@@ -24,6 +24,13 @@ A platform that lets small organizations order digital solutions without hiring 
 - [Open GoTrainee](https://gotrainee-web.onrender.com) | [View the code](https://github.com/abdelmoen1/Frontend)
 - Laravel 12, React 19, Gemini, PostgreSQL
 
+### BRISK Academy
+
+A course site for a training academy that runs live online evening courses. Learners register with a name and a phone number or email, with no account, and staff run courses, instructors, registrations and site content from a protected admin area.
+
+- [Open BRISK Academy](https://brisk-academy.vercel.app) (client project, code is private)
+- NestJS, TypeORM, React 19, TypeScript, PostgreSQL
+
 ---
 
 ## Features
