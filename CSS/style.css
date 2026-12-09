@@ -27,6 +27,17 @@
     --go-line: #E2E7EE;
     --go-text: #4A5570;
 
+    /* BRISK Academy */
+    --brisk-navy: #0B1F3A;
+    --brisk-navy-soft: #1B3A63;
+    --brisk-teal: #0E9F96;
+    --brisk-teal-light: #2CC5B8;
+    --brisk-amber: #F5A524;
+    --brisk-bg: #F3F7F8;
+    --brisk-line: #DCE6EA;
+    --brisk-text: #4A5D74;
+    --font-brisk: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+
     --font-display: 'Sofia Sans Extra Condensed', 'Changa', sans-serif;
     --font-body: 'IBM Plex Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
     --font-product: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
@@ -67,6 +78,18 @@
     --nav-bg: var(--go-paper);
     --nav-fg: var(--navy);
     --bar: var(--gold);
+}
+
+[data-tone="brisk"] {
+    --nav-bg: var(--brisk-navy);
+    --nav-fg: #fff;
+    --bar: var(--brisk-amber);
+}
+
+[data-tone="brisk-light"] {
+    --nav-bg: var(--brisk-bg);
+    --nav-fg: var(--brisk-navy);
+    --bar: var(--brisk-teal);
 }
 
 /* Section elements carry data-tone too, but only the page root paints it */
@@ -264,6 +287,14 @@ html[data-tone="navy"] .site-nav {
 
 html[data-tone="light"] .site-nav {
     background: var(--go-paper);
+}
+
+html[data-tone="brisk"] .site-nav {
+    background: var(--brisk-navy);
+}
+
+html[data-tone="brisk-light"] .site-nav {
+    background: var(--brisk-bg);
 }
 
 html[data-tone="black"] .site-nav {
@@ -983,6 +1014,97 @@ html[data-tone="black"] .site-nav {
 }
 
 /* ======================
+   BRISK Academy: flat navy, teal and amber, one typeface
+====================== */
+.project--brisk {
+    --muted: var(--brisk-text);
+    --line: var(--brisk-line);
+
+    color: var(--brisk-navy);
+    background: var(--brisk-bg);
+}
+
+.project--brisk .ticker {
+    color: #fff;
+    background: var(--brisk-navy);
+}
+
+.project--brisk .ticker span:nth-child(2n) {
+    color: var(--brisk-amber);
+}
+
+.project--brisk .project__grid {
+    font-family: var(--font-brisk);
+}
+
+.project--brisk .project__title {
+    font-weight: 600;
+    font-size: clamp(1.875rem, 3.4vw, 3rem);
+    color: var(--brisk-navy);
+}
+
+.project--brisk .rules dt {
+    color: var(--brisk-navy);
+}
+
+.project--brisk .rules dt::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-inline-end: 10px;
+    border-radius: 3px;
+    background: var(--brisk-teal);
+}
+
+.project--brisk .rules>div:nth-child(2) dt::before {
+    background: var(--brisk-amber);
+}
+
+.project--brisk .rules>div:nth-child(3) dt::before {
+    background: var(--brisk-navy-soft);
+}
+
+.project--brisk .btn {
+    border-radius: 999px;
+    color: var(--brisk-navy);
+    background: var(--brisk-amber);
+}
+
+.project--brisk .btn:hover {
+    background: #FFB940;
+}
+
+.project__note {
+    font-size: .875rem;
+    color: var(--muted);
+}
+
+.project__media--brisk {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    min-width: 0;
+    padding-block-end: 0;
+    padding-inline-end: clamp(48px, 9vw, 120px);
+}
+
+.project__media--brisk .project__shot {
+    border: 1px solid var(--brisk-line);
+    box-shadow: 0 1px 2px rgba(11, 31, 58, .08);
+}
+
+.project__phone {
+    position: absolute;
+    inset-block-end: -24px;
+    inset-inline-end: 0;
+    width: clamp(120px, 26%, 190px);
+    border: 6px solid var(--brisk-navy);
+    border-radius: 24px;
+    box-shadow: 0 12px 32px rgba(11, 31, 58, .22);
+}
+
+/* ======================
    GoTrainee route
 ====================== */
 .motion .route-pin {
@@ -1180,7 +1302,7 @@ html:not(.motion) .route__steps {
 
 .stack table {
     width: 100%;
-    min-width: 600px;
+    min-width: 760px;
     border-collapse: collapse;
 }
 
@@ -1199,7 +1321,7 @@ html:not(.motion) .route__steps {
 }
 
 .stack tbody th {
-    width: 26%;
+    width: 19%;
     font-weight: 600;
 }
 

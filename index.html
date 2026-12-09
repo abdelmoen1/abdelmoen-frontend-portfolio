@@ -29,7 +29,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Changa:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Changa:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap"
         rel="stylesheet">
 
     <!-- Styles -->
@@ -58,6 +58,7 @@
         <nav aria-label="Main navigation" data-i18n-aria="navLabel">
             <a href="#hisbah" data-scramble data-i18n="navHisbah">Hisbah</a>
             <a href="#gotrainee" data-scramble>GoTrainee</a>
+            <a href="#brisk" data-scramble>BRISK</a>
             <a href="#stack" data-scramble data-i18n="navStack">Stack</a>
             <a href="#contact" data-scramble data-i18n="navContact">Contact</a>
         </nav>
@@ -232,6 +233,70 @@
             </div>
         </section>
 
+        <!-- ===================== BRISK Academy ===================== -->
+        <section class="project project--brisk" id="brisk" aria-labelledby="brisk-title">
+
+            <div class="ticker" aria-hidden="true" dir="ltr" data-tone="brisk">
+                <div class="ticker__row" data-direction="1">
+                    <span>BRISK</span><span lang="ar">أكاديمية</span><span>BRISK</span><span lang="ar">أكاديمية</span>
+                    <span>BRISK</span><span lang="ar">أكاديمية</span><span>BRISK</span><span lang="ar">أكاديمية</span>
+                </div>
+            </div>
+
+            <div class="wrap project__grid" data-tone="brisk-light">
+                <div class="project__copy">
+                    <div class="project__brand">
+                        <img src="images/brisk-logo.svg" width="64" height="64" alt="BRISK Academy logo"
+                            data-i18n-alt="briskLogoAlt" loading="lazy">
+                        <p><span data-i18n="briskName">BRISK Academy</span> <span class="project__status"
+                                data-i18n="briskStatus">Live, built for a training academy</span></p>
+                    </div>
+
+                    <h2 class="project__title" id="brisk-title" data-split data-i18n="briskTitle">Pick a course.
+                        Register without an account.</h2>
+
+                    <p class="project__lead" data-reveal data-i18n="briskLead">BRISK Academy runs live online
+                        evening courses. Learners find a course and register with a name and a phone number or email.
+                        Staff manage courses, instructors, registrations and the site's own text from a protected admin
+                        area.</p>
+
+                    <dl class="rules">
+                        <div data-reveal>
+                            <dt data-i18n="briskRule1">No account, no password</dt>
+                            <dd data-i18n="briskRule1Text">A reference number appears as soon as the form is saved.
+                                Sending again after a dropped connection never registers twice.</dd>
+                        </div>
+                        <div data-reveal>
+                            <dt data-i18n="briskRule2">This week on the home page</dt>
+                            <dd data-i18n="briskRule2Text">Every open course is drawn on a weekly timetable, coloured
+                                by its training area.</dd>
+                        </div>
+                        <div data-reveal>
+                            <dt data-i18n="briskRule3">The admin is locked on the server</dt>
+                            <dd data-i18n="briskRule3Text">Session cookie with CSRF checks. Meeting links and learner
+                                contacts never reach public pages, and end-to-end tests check it.</dd>
+                        </div>
+                    </dl>
+
+                    <div class="project__actions">
+                        <a class="btn" href="https://brisk-academy.vercel.app" target="_blank"
+                            rel="noopener noreferrer" data-i18n="briskOpen">Open BRISK Academy</a>
+                        <p class="project__note" data-i18n="briskPrivate">Client project, so the code stays private.</p>
+                    </div>
+                </div>
+
+                <div class="project__media project__media--brisk">
+                    <img class="project__shot" src="images/brisk-home.webp" width="1440" height="900" loading="lazy"
+                        alt="BRISK Academy home page with this week's course timetable" data-i18n-alt="briskHomeAlt">
+                    <img class="project__shot" src="images/brisk-courses.webp" width="1440" height="900"
+                        loading="lazy" alt="BRISK Academy course catalogue with area and price filters"
+                        data-i18n-alt="briskCoursesAlt">
+                    <img class="project__phone" src="images/brisk-mobile.webp" width="600" height="1298"
+                        loading="lazy" alt="BRISK Academy home page on a phone" data-i18n-alt="briskMobileAlt">
+                </div>
+            </div>
+        </section>
+
         <!-- ===================== Stack ===================== -->
         <section class="stack" id="stack" data-tone="black" aria-labelledby="stack-title">
             <div class="wrap">
@@ -245,6 +310,7 @@
                                 <td></td>
                                 <th scope="col" data-i18n="navHisbah">Hisbah</th>
                                 <th scope="col">GoTrainee</th>
+                                <th scope="col">BRISK</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -252,15 +318,19 @@
                                 <th scope="row" data-i18n="layerWeb">Web</th>
                                 <td>React 19, Vite</td>
                                 <td>React 19, Vite</td>
+                                <td>React 19, Vite, TypeScript</td>
                             </tr>
                             <tr>
                                 <th scope="row" data-i18n="layerApi">API</th>
                                 <td>Laravel 12</td>
                                 <td>Laravel 12</td>
+                                <td>NestJS, TypeORM</td>
                             </tr>
                             <tr>
                                 <th scope="row" data-i18n="layerMobile">Mobile</th>
                                 <td data-i18n="stackFlutter">Flutter for Android, with camera barcode scanning</td>
+                                <td class="stack__none"><span aria-hidden="true">&ndash;</span><span class="sr-only"
+                                        data-i18n="stackNone">Not used</span></td>
                                 <td class="stack__none"><span aria-hidden="true">&ndash;</span><span class="sr-only"
                                         data-i18n="stackNone">Not used</span></td>
                             </tr>
@@ -269,27 +339,32 @@
                                 <td class="stack__none"><span aria-hidden="true">&ndash;</span><span class="sr-only"
                                         data-i18n="stackNone">Not used</span></td>
                                 <td data-i18n="stackGemini">Gemini for discovery chats and skill tests</td>
+                                <td class="stack__none"><span aria-hidden="true">&ndash;</span><span class="sr-only"
+                                        data-i18n="stackNone">Not used</span></td>
                             </tr>
                             <tr>
                                 <th scope="row" data-i18n="layerData">Database</th>
                                 <td>MySQL</td>
+                                <td>PostgreSQL</td>
                                 <td>PostgreSQL</td>
                             </tr>
                             <tr>
                                 <th scope="row" data-i18n="layerTests">Testing</th>
                                 <td>PHPUnit, Playwright</td>
                                 <td>PHPUnit, Vitest</td>
+                                <td data-i18n="stackBriskTests">Vitest, end-to-end against a real database</td>
                             </tr>
                             <tr>
                                 <th scope="row" data-i18n="layerHosting">Hosting</th>
                                 <td>Vercel, Render</td>
                                 <td>Render, Neon</td>
+                                <td>Vercel, Render, Neon</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <p class="stack__note" data-reveal data-i18n="stackNote">Underneath both: HTML, CSS, JavaScript, Git,
+                <p class="stack__note" data-reveal data-i18n="stackNote">Underneath all three: HTML, CSS, JavaScript, Git,
                     right-to-left layouts and accessibility. This page uses plain HTML, CSS and JavaScript, with no
                     framework.</p>
             </div>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="67 90 480 480" role="img" aria-labelledby="title">
+  <title id="title">BRISK icon</title>
+  <rect x="67" y="90" width="480" height="480" rx="104" fill="#0B1F3A"/>
+  <g id="symbol" fill-rule="evenodd">
+    <path fill="#FFFFFF" d="M165 116h187c74 0 120 43 120 106 0 62-47 96-120 96H165V116Zm62 63v76h119c27 0 43-12 43-33s-16-43-43-43H227Z"/>
+    <path fill="#2CC5B8" d="M165 313h187c91 0 146 45 146 116 0 70-58 116-145 116H165V451h62v31h126c51 0 82-20 82-53 0-39-31-63-82-63H227v87h-62V313Zm62 53v63h119c54 0 79 14 79 53 0 34-31 53-78 53H227v-30h120c26 0 40-9 40-23 0-16-14-26-41-26H227v-40Z"/>
+  </g>
+  <g id="arrow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M141 360c65 2 109-11 153-51l59-53" stroke="#FFFFFF" stroke-width="51"/>
+    <path d="m322 251 38 1-9 43" stroke="#F5A524" stroke-width="19"/>
+    <path d="M141 441c66 9 110-9 153-49l57-53" stroke="#2CC5B8" stroke-width="52"/>
+    <path d="m316 333 42 2-9 44" stroke="#F5A524" stroke-width="20"/>
+  </g>
+</svg>
